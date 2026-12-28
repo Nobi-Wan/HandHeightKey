@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{E3717E7F-F23A-4700-A99A-9F74D5768668}</ProjectGuid>
+    <RootNamespace>Installer</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="HandHeightKey.props" />
+  </ImportGroup>
+  <PropertyGroup>
+    <NMakeBuildCommandLine>call "$(HhkRoot)installer\build-installer.cmd" "$(OutDir)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>call "$(HhkRoot)installer\build-installer.cmd" "$(OutDir)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>if exist "$(HhkRoot)build\vs\installer" rmdir /s /q "$(HhkRoot)build\vs\installer"</NMakeCleanCommandLine>
+    <NMakeOutput>$(HhkRoot)build\vs\installer\</NMakeOutput>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="..\installer\HandHeightKey.iss" />
+    <None Include="..\installer\build-installer.cmd" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="Layer.vcxproj">
+      <Project>{96741D0C-2DB9-4962-B9CF-C0BD9FE73B73}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="Companion.vcxproj">
+      <Project>{F5049408-21B3-4385-9251-104E88DB91A0}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

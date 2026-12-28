@@ -1,0 +1,50 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Companion", "vs\Companion.vcxproj", "{F5049408-21B3-4385-9251-104E88DB91A0}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Layer", "vs\Layer.vcxproj", "{96741D0C-2DB9-4962-B9CF-C0BD9FE73B73}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SelfTest", "vs\SelfTest.vcxproj", "{420CCC27-9352-4315-82D9-EDC412B38F1A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Installer", "vs\Installer.vcxproj", "{E3717E7F-F23A-4700-A99A-9F74D5768668}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{621B8EFF-874F-4B18-AB10-CAD4A2ECBD4F}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+		CMakeLists.txt = CMakeLists.txt
+		XR_APILAYER_NOVENDOR_handheightkey.json = XR_APILAYER_NOVENDOR_handheightkey.json
+		src\common\hhk_version.h = src\common\hhk_version.h
+		vs\HandHeightKey.props = vs\HandHeightKey.props
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F5049408-21B3-4385-9251-104E88DB91A0}.Debug|x64.ActiveCfg = Debug|x64
+		{F5049408-21B3-4385-9251-104E88DB91A0}.Debug|x64.Build.0 = Debug|x64
+		{F5049408-21B3-4385-9251-104E88DB91A0}.Release|x64.ActiveCfg = Release|x64
+		{F5049408-21B3-4385-9251-104E88DB91A0}.Release|x64.Build.0 = Release|x64
+		{96741D0C-2DB9-4962-B9CF-C0BD9FE73B73}.Debug|x64.ActiveCfg = Debug|x64
+		{96741D0C-2DB9-4962-B9CF-C0BD9FE73B73}.Debug|x64.Build.0 = Debug|x64
+		{96741D0C-2DB9-4962-B9CF-C0BD9FE73B73}.Release|x64.ActiveCfg = Release|x64
+		{96741D0C-2DB9-4962-B9CF-C0BD9FE73B73}.Release|x64.Build.0 = Release|x64
+		{420CCC27-9352-4315-82D9-EDC412B38F1A}.Debug|x64.ActiveCfg = Debug|x64
+		{420CCC27-9352-4315-82D9-EDC412B38F1A}.Debug|x64.Build.0 = Debug|x64
+		{420CCC27-9352-4315-82D9-EDC412B38F1A}.Release|x64.ActiveCfg = Release|x64
+		{420CCC27-9352-4315-82D9-EDC412B38F1A}.Release|x64.Build.0 = Release|x64
+		{E3717E7F-F23A-4700-A99A-9F74D5768668}.Debug|x64.ActiveCfg = Debug|x64
+		{E3717E7F-F23A-4700-A99A-9F74D5768668}.Release|x64.ActiveCfg = Release|x64
+		{E3717E7F-F23A-4700-A99A-9F74D5768668}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4938CB37-CFFB-4B00-A0DD-6ED81BAFF40C}
+	EndGlobalSection
+EndGlobal
