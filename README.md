@@ -8,8 +8,8 @@ reference point you set yourself, for example your hands' rest position on throt
 It can also start an app, open a file or a URL. A small companion app lets you set everything
 up while the game is running and shows your hands live.
 
-Typical use: lift your hand off the HOTAS to toggle a VR zoom, push-to-talk, a kneeboard or a
-headtracking pause – without looking for a button.
+Typical use: lift your hand off the HOTAS to toggle VR Hands Passthrough in Virtual Desktop to 
+use a keyboard, a kneeboard, your streamdecks or button boxes without looking for a button.
 
 ![HandHeightKey companion app](docs/screenshot.png)
 
@@ -28,7 +28,7 @@ headtracking pause – without looking for a button.
 - **Companion app** with a live view of both hands. Every change is saved and applied to the
   running game immediately. *Capture in 3 s* sets the thresholds from your real hand positions.
 - **Lightweight:** about 0.2 µs of work per frame, no rendering, no GPU work.
-- English and German installer.
+- Installer.
 
 ## Requirements
 
